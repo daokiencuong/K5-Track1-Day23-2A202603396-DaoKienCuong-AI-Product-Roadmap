@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đào Kiên Cường
+- Mã học viên: 2A202603396
+- Lớp: K5 Track 1
+- Sản phẩm AI: P-018 Onboarding Buddy giúp HR xây hành trình hội nhập từ tài liệu đã duyệt và giúp nhân viên mới học, làm việc được giao, hỏi đáp có dẫn nguồn theo quyền truy cập.
 
 | Nhiệm vụ | File |
 |---|---|
