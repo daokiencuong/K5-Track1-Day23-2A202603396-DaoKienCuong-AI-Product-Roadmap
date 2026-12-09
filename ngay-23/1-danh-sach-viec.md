@@ -25,9 +25,9 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 5 | 5 | 0,8 | 2 | 0,5 | 0,2 | 0,1 | 6,41 | 1 | Tự làm | Nền tảng đo riêng theo vị trí; có golden_dataset.yaml nhưng chưa đủ bộ đề pilot nên đánh giá 0,2; cần trước mọi bước tăng tự động. |
+| 1 | 5 | 5 | 0,8 | 2 | 0,5 | 0,2 | 0,1 | 6,41 | 1 | Tự làm | Nền tảng đo riêng theo vị trí; có [golden_dataset.yaml](../nguon-p018/eval/golden_dataset.yaml) nhưng chưa đủ bộ đề pilot nên đánh giá 0,2; cần trước mọi bước tăng tự động. |
 | 2 | 5 | 5 | 0,5 | 4 | 0,6 | 0,2 | 0,3 | 1,86 | 5 | Tự làm | Là giá trị lõi nhưng chưa có bộ đề đại diện hoặc pilot nên tự tin 0,5; nguồn HR và quyền riêng làm rủi ro bị nuốt thấp hơn tính năng hỏi đáp chung. |
-| 3 | 5 | 5 | 0,8 | 3 | 0,7 | 0,5 | 0,1 | 5,07 | 2 | Tự làm | Hợp đồng PRODUCT.md đã quy định HR duyệt, quyền và phiên bản; vẫn cần kiểm thử trên nguồn pilot, hạn an toàn khiến việc này ở tầng Bây giờ. |
+| 3 | 5 | 5 | 0,8 | 3 | 0,7 | 0,5 | 0,1 | 5,07 | 2 | Tự làm | [Hợp đồng sản phẩm](../nguon-p018/PRODUCT.md) đã quy định HR duyệt, quyền và phiên bản; vẫn cần kiểm thử trên nguồn pilot, hạn an toàn khiến việc này ở tầng Bây giờ. |
 | 4 | 4 | 5 | 0,5 | 2 | 0,3 | 0,2 | 0,1 | 2,97 | 3 | Tự làm | Hồ sơ cho pilot chưa được xác nhận; hạn tuân thủ đẩy lên tầng Bây giờ dù điểm không đứng đầu. |
 | 5 | 4 | 4 | 0,5 | 2 | 0,5 | 0,3 | 0,2 | 2,52 | 4 | Tự làm | Chưa có bảng giá trị pilot; đo token và thời gian duyệt là điều kiện để thay ước lượng chi phí bằng số thực. |
 | 6 | 4 | 4 | 0,5 | 4 | 0,6 | 0,4 | 0,2 | 1,35 | 6 | Chờ | Luồng đã có trong hợp đồng sản phẩm nhưng mức hoàn thành của cohort chưa đo; xem lại ngày 90 sau khi có dữ liệu pilot và cổng hỏi đáp. |

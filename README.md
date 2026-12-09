@@ -99,6 +99,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 |---|---|
 | [`README.md`](README.md) | **Mục 1** của bài nộp: thông tin người nộp, sản phẩm, và mục lục |
 | [`ngay-23/`](ngay-23/) | Bài làm: **Nhiệm vụ 0–5** theo đúng thứ tự, cộng AI log |
+| [`nguon-p018/`](nguon-p018/) | Bản sao các file P-018 dùng làm nguồn cho bài lab; xem [danh mục nguồn](nguon-p018/README.md) |
 | [`docs/`](docs/) | Hướng dẫn từng nhiệm vụ và bản mẫu |
 | [`scripts/`](scripts/) | `tinh_diem.py` tự tính điểm ưu tiên và chi phí mỗi việc; `kiem_nop_bai.py` tự kiểm trước khi nộp |
 | [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng |
